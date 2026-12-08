@@ -1,3 +1,14 @@
+### certifications & badges.
+
+<table>
+  <tr>
+    <td align="center"><a href="https://www.tines.com/university/tines-stories-foundations/path-completed/?badge_id=c30a566c-273b-4128-8624-87ba27ebd4db"><img src="./assets/tines-stories-foundations.png" width="76" height="76" alt="Tines Stories Foundations"><br>Tines Stories Foundations</a></td>
+    <td align="center"><a href="https://www.credly.com/badges/fc803e69-aff6-4b94-a234-cb29d0117101/public_url"><img src="./assets/aws-incident-response.png" width="76" height="76" alt="AWS Incident Response Demonstrated"><br>AWS Incident Response Demonstrated</a></td>
+    <td align="center"><a href="https://tryhackme.com/p/pulkitrais"><img src="./assets/tryhackme-adversarial-defence-ops.png" width="76" height="76" alt="Adversarial Defence Ops"><br>Adversarial Defence Ops</a></td>
+    <td align="center"><a href="https://tryhackme.com/p/pulkitrais"><img src="./assets/tryhackme-hash-cracker.png" width="76" height="76" alt="Hash Cracker"><br>Hash Cracker</a></td>
+  </tr>
+</table>
+
 <div align="center">
   <img src="assets/header.svg" alt="pulkit rai" width="100%" />
 </div>
